@@ -1,0 +1,36 @@
+{
+  "name": "contract-review-skills",
+  "description": "Agent Skills for first-pass contract review: defined-term and cross-reference proofreading, risk flags with negotiation suggestions and missing-clause checklists, and key dates, renewal deadlines and amounts exported to CSV or calendar.",
+  "owner": {
+    "name": "Saizul Amin",
+    "url": "https://github.com/saizul"
+  },
+  "plugins": [
+    {
+      "name": "contract-review-skills",
+      "source": "./",
+      "description": "Agent Skills that give Claude Code and Codex a repeatable first pass over contracts (.docx, .txt, .md): audit defined terms, check section and schedule cross-references, flag risky clauses (indemnity, uncapped liability, auto-renewal, non-compete, IP assignment, payment and late fees) with negotiation suggestions and missing-clause checklists for NDA, MSA, SaaS, employment and lease agreements, and extract key dates, notice deadlines and amounts (BDT/Taka, USD and more) to JSON, CSV or .ics. Not legal advice.",
+      "category": "productivity",
+      "tags": [
+        "contracts",
+        "legal",
+        "contract-review",
+        "legaltech",
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "nda",
+        "msa",
+        "saas",
+        "docx",
+        "bangladesh"
+      ],
+      "skills": [
+        "./skills/contract-defined-terms",
+        "./skills/contract-crossref-check",
+        "./skills/contract-risk-flags",
+        "./skills/contract-key-dates"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+MASTER SERVICES AGREEMENT
+
+This Master Services Agreement (the "Agreement") is made on 15 January 2026 between Example Buyer Ltd (the "Client") and Example Vendor Ltd (the "Vendor") (each a "Party" and together the "Parties").
+
+1. DEFINITIONS
+
+1.1 "Services" means the services described in Schedule A.
+1.2 "Fees" means the fees set out in Schedule B.
+1.3 "Deliverables" means all work product delivered under this Agreement.
+1.4 "Confidential Information" means all non-public information disclosed by a Party.
+1.5 "Affiliate" means any entity controlling or controlled by a Party.
+1.6 "Services" means the support services described in Schedule C.
+
+2. TERM
+
+2.1 This Agreement commences on the Effective Date and continues for an initial term of two (2) years.
+2.2 This Agreement shall automatically renew for successive one (1) year periods unless either Party gives written notice of non-renewal at least ninety (90) days prior to the end of the then-current term.
+
+3. SERVICES
+
+3.1 The Vendor shall perform the services in accordance with Section 3.4 and the Service Levels.
+3.2 The Client shall provide access as described in Section 9.2.
+3.4 The Vendor may subcontract with the Client's consent.
+3.4 The Vendor shall keep records of the Deliverables.
+
+4. FEES AND PAYMENT
+
+4.1 The Client shall pay each invoice within sixty (60) days of receipt. The monthly fee is BDT 1,50,000 plus VAT.
+4.2 Late payments bear interest at 2% per month until paid.
+4.3 A one-time setup fee of USD 5,000 is payable on 1 February 2026.
+
+5. INTELLECTUAL PROPERTY
+
+5.1 The Vendor hereby assigns to the Client all right, title and interest in the Deliverables, including all intellectual property rights.
+
+6. CONFIDENTIALITY
+
+6.1 Each Party shall keep the confidential information of the other Party secret in perpetuity.
+
+7. INDEMNITY AND LIABILITY
+
+7.1 The Vendor shall indemnify, defend and hold harmless the Client from any and all claims, losses and damages arising from the Services.
+7.2 The Vendor's liability under this Agreement shall be unlimited.
+
+8. TERMINATION
+
+8.1 The Client may terminate this Agreement at any time for convenience on thirty (30) days written notice.
+8.2 The Vendor shall not, for a period of twenty-four (24) months after termination, compete with the Client or solicit its employees.
+
+9. GENERAL
+
+9.1 This Agreement is governed by the laws of Bangladesh and the courts of Dhaka have exclusive jurisdiction.
+9.3 Notices must be in writing.
+
+SCHEDULE A - SERVICES
+
+SCHEDULE B - FEES

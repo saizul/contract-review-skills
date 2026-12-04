@@ -1,0 +1,27 @@
+{
+  "name": "contract-review-skills",
+  "displayName": "Contract Review Skills",
+  "version": "0.1.0",
+  "description": "Agent Skills that give Claude Code and Codex a repeatable first pass over contracts (.docx, .txt, .md): audit defined terms, check section and schedule cross-references, flag risky clauses (indemnity, uncapped liability, auto-renewal, non-compete, IP assignment, payment and late fees) with negotiation suggestions and missing-clause checklists for NDA, MSA, SaaS, employment and lease agreements, and extract key dates, notice deadlines and amounts (BDT/Taka, USD and more) to JSON, CSV or .ics. Not legal advice.",
+  "author": {
+    "name": "Saizul Amin",
+    "url": "https://github.com/saizul"
+  },
+  "homepage": "https://github.com/saizul/contract-review-skills",
+  "repository": "https://github.com/saizul/contract-review-skills",
+  "license": "MIT",
+  "keywords": [
+    "contracts",
+    "legal",
+    "contract-review",
+    "legaltech",
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "nda",
+    "msa",
+    "saas",
+    "docx",
+    "bangladesh"
+  ]
+}
